@@ -10,10 +10,10 @@
 
 ###### Rules:  
 * Variables should be as close to where they are used as possible
-* Varibales should be named like `myVariable`
+* Variables should be named like `myVariable`
 
 |Category       | Type          | Size (bytes)  |
-|-------------  | ------------- |:-------------:|
+|:-------------  | :------------|:------:|
 |Boolean        | bool          | 1 |
 |Character      | char          | 1 |
 |               | wchar_t       | 1 |
