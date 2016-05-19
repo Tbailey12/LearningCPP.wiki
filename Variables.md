@@ -4,7 +4,7 @@
 |`int x`     | Declaration statement|
 |`x = 5`     | Assignment statement|
 |`int x = 5` | Copy initialization|
-|`int x(5)`  | Direct initialization - **Preferred**|
+|`int x(5)`  | Direct initialization - *Preferred*|
 |`int x{5}`  | Uniform initialization - Works for some types that direct doesn't|
 |`int a,b`   |Define multiple variables at once|
 
