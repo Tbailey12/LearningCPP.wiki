@@ -1,12 +1,12 @@
 ##### Variables
-`int x` - Declaration statement  
-`x = 5` - Assignment statement  
-`int x = 5` - Copy initialization  
-`int x(5)` - Direct initialization - **Preferred**  
-`int x{5}` - Uniform initialization - Works for some types that direct doesn't  
-
-Define multiple variables at once  
-`int a,b`
+|Code|Effect|
+|----|-----|
+|`int x`     | Declaration statement|
+|`x = 5`     | Assignment statement|
+|`int x = 5` | Copy initialization|
+|`int x(5)`  | Direct initialization - **Preferred**|
+|`int x{5}`  | Uniform initialization - Works for some types that direct doesn't|
+|`int a,b`   |Define multiple variables at once|
 
 ###### Rules:  
 * Variables should be as close to where they are used as possible
