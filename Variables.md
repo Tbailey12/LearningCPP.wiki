@@ -31,3 +31,5 @@
 |               | int32_t       | 4 |
 |               | int64_t       | 8 |
 For fixed width integers - `#include "stdint.h"`
+
+`static_cast <new_type>(variable name)` - Change variable type
