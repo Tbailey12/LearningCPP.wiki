@@ -1,1 +1,0 @@
-[as](https://github.com/Tbailey12/LearningCPP/wiki/1.1-Data-Types)
